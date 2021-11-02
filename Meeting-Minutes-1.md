@@ -1,7 +1,7 @@
 **Date/Location:** 25-Aug-2021, ZOOM <br/>
 **Attendees:** MD. Azizul Hakim Sowrov(MAHS), Siam Ahmed (SA), Farhan Naser (FN), Maliha Amatullah (MA), Mushfiqur Reza (MR) <br/>
-**Start Time:** 7.00pm<br/>
-**End Time:** 8.25pm<br/>
+**Start Time:** 8.00pm<br/>
+**End Time:** 9.30pm<br/>
 
 Decisions: 
 
