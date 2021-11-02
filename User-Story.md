@@ -69,3 +69,43 @@ Scenario:
 2.    The manager adds the name of the occasion and the corresponding date to the form.
 3.    The manager selects which recipes will be used the most during those occasions and the system takes the data from the manager and calculates the list of ingredients required for those recipes.
 4.    The system will request  “Check Threshold” .
+
+UPADTE INVENTORY
+Front: 
+As a manager, I would like to update the inventory to my inventory management system.
+
+Back:
+Scenario:
+1.	The manager receives a form upon pressing “Update inventory” button.
+2.	If there is any update in the inventory list, the manager edits the form accordingly and saves the changes.
+3.	The system acknowledges the system and updates the database.
+
+CORRECT INVENTORY:
+Front:
+As a manage, I would like to correct my inventory to my inventory management system.
+
+Back:
+Scenario:
+1.	After pressing the “Correct Inventory” button, the manager views a form with the list of all the ingredients along with their corresponding quantities. 
+2.	If any correction is needed, the manager enters the value and presses the submit button, as a result the system calculates the errors and fixed amount of resources and determines the amount of ingredient used in each recipe.
+3.	The system prints the list and the manager acknowledges that the inventory is correct.
+
+CHECK THRESHOLD:
+Front:
+As a manager, I would like to check the threshold value of the ingredients and the predicted usage of them.
+
+Back:
+Scenario:
+1.	The system compares the current and threshold values of the resources. A listing is created containing the ingredients under the threshold values as well as the predicted usage of the ingredients and is presented to the Manager.
+2.	The manager presses the “Process Order” button to send out the orders.
+3.	If the Manager presses Cancel, no orders are processed.
+
+ADD INGREDIENT:
+Front:
+As a manager, I would like to add ingredients to my inventory.
+
+Back:
+Scenario:
+1.	The program presents the form to the Manager by adding a new ingredient.
+2.	The Manager includes the details of the ingredient including the vendor from whom the recipe was obtained. If the vendor is not currently part of the current data, the Manager must add a new vendor on the charge of using “Add Vendor”.
+3.	 The manager then confirms the details of the ingredient and presses the “Add” button as a result the system is now making a new ingredient available to the Manager. 
