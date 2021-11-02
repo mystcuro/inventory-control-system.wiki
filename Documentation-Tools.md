@@ -9,7 +9,7 @@ Link: [Using Sphinx](https://www.youtube.com/watch?v=PJ9nM7HoQ-Y&fbclid=IwAR0STm
 
 ### Source Code Documentation Example:<br/>
 #### Source Code:<br/>
-![Capture](https://fiverr-res.cloudinary.com/images/t_main1,q_auto,f_auto,q_auto,f_auto/gigs/118541885/original/d37934d01b95d61584bb5f9fe0910146bd7f975e/make-a-python-code-for-you.png)
+![Capture](https://user-images.githubusercontent.com/34968056/91026460-94e91f00-e61c-11ea-8f11-e316d9e8c1c2.JPG)
 
 #### HTML Documentation:
 ![](https://github.com/mystcuro/inventory-control-system/)
