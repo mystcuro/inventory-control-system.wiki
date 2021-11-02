@@ -1,5 +1,5 @@
-**Date/Location:** 25-Aug-2021, zoom
-# Information Updates/Reminders
+**Date/Location:** 27-Aug-2021, zoom
+# Reminders
 
 * The next 12 weeks, we are going to work on a project.
 * Everyone should be able to use git, github wiki’s, Trello, Discord.
