@@ -1,4 +1,4 @@
-# Information Updates/Reminders:
+# Reminders:
 
 * The next two weeks, we are going to add user story for the Fast Food billing management system.
 
