@@ -16,3 +16,6 @@ fashioned way. They have to count the end of every day how much they used and ho
 much inventory items left. Based on that they also need to decide how much more stock
 they need. Also they need to prepare order documents to send it to the vendors for
 restocking necessary items
+
+#Team Members
+![](https://github.com/mystcuro/inventory-control-system/blob/main/img/Team.png)
