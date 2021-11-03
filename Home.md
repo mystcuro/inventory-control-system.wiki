@@ -17,5 +17,6 @@ much inventory items left. Based on that they also need to decide how much more 
 they need. Also they need to prepare order documents to send it to the vendors for
 restocking necessary items
 
-#Team Members
+# Team Members
+
 ![](https://github.com/mystcuro/inventory-control-system/blob/main/img/Team.png)
